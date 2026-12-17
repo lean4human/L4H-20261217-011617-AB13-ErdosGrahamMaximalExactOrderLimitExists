@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011617-AB13-ErdosGrahamMaximalExactOrderLimitExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8b0579ed258f33e0c9519c5f4e6f4cfc52699e056b0b595cd9f01368cc3b8d19",
+      "source": {
+        "revision": "4b17d92d9ff38663426406831f1d0519247bb8a0",
+        "path": "README.md",
+        "sha256": "95be8498358b5c4572b876c412a4d14f6757801f8747966bfc7d9b46ed829148",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Acta Arithmetica 37 (1980), p. 206, Concluding remarks, question 1, existence clause. See p. 201 for both least orders and p. 203 for the maximum and Theorem 2.",
+        "prior_credit": "Erdős and Graham proved that the maximum exists and gave quadratic bounds. Grekos, Nash and Plagne sharpened bounds for the related maximum over bases of ordinary order at most the parameter. Plagne reports an expectation favoring the lower leading coefficient. Colin Snyder later posted a claim of convergence to one third for that at-most-order formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $r\\ge 2$, let $g(r)$ be the greatest finite exact order attained by an asymptotic additive basis of ordinary order $r$. Show that the ordinary real limit $$\\lim_{r\\to\\infty}\\frac{g(r)}{r^2}$$ exists. The original question also asks to determine the value if possible.",
+          "title": "Existence of the Erdős–Graham limit for maximal exact orders of additive bases",
+          "value": "The limit describes the asymptotic cost of requiring a single exact summand count in additive bases of a prescribed ordinary order."
+        },
+        "zh": {
+          "statement": "对每个整数 $r\\ge 2$，令 $g(r)$ 为普通阶等于 $r$ 的渐近加法基所能达到的最大有限精确阶。证明实数极限 $$\\lim_{r\\to\\infty}\\frac{g(r)}{r^2}$$ 存在。原题还问，如果可能，求出这个极限的值。",
+          "title": "加法基最大精确阶的 Erdős–Graham 极限是否存在",
+          "value": "这个极限刻画了在普通阶给定时，把加法表示的项数固定下来会使所需项数增加多少。"
+        }
+      }
+    }
+  }
 }
